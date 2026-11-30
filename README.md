@@ -1,13 +1,13 @@
 # 🃏 KlondikeCLI
 
-![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20GNU%2FLinux%20%7C%20macOS-blue)
+![Platform](https://img.shields.io/badge/platform-GNU%2FLinux%20%7C%20Windows%20%7C%20macOS-blue)
 ![C++](https://img.shields.io/badge/C%2B%2B-17-blue)
 ![CMake](https://img.shields.io/badge/CMake-%3E%3D3.15-blue)
 [![License](https://img.shields.io/badge/license-GPLv3-green)](LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/Evilchuck666/KlondikeCLI?label=download&sort=semver)](https://github.com/Evilchuck666/KlondikeCLI/releases/latest)
 [![Build and tests](https://github.com/Evilchuck666/KlondikeCLI/actions/workflows/release.yaml/badge.svg?branch=main)](https://github.com/Evilchuck666/KlondikeCLI/actions/workflows/release.yaml)
 
-**Klondike solitaire in your terminal, written in plain C++17.**
+**A deck. A terminal. A little patience.**
 
 KlondikeCLI is the classic Klondike solitaire played from the console: seven
 tableau columns, four foundations, a stock and a waste pile. Each deal comes
@@ -33,7 +33,7 @@ Recorded output of an actual KlondikeCLI game: seed 42, draw one, one move. The 
 
 ## ✨ Features
 
-- Classic Klondike rules: build the tableau down in alternating colours and
+- Classic Klondike rules: build the tableau down in alternating colors and
   the foundations up by suit, from Ace to King.
 - Draw one card or three cards at a time.
 - Seeded deals: the same positive integer always deals the same game.
@@ -43,7 +43,7 @@ Recorded output of an actual KlondikeCLI game: seed 42, draw one, one move. The 
 
 ## 📥 Download
 
-### Quick install
+### ⚡ Quick install
 
 On **GNU/Linux** or **macOS**, run one of these in a terminal:
 
@@ -76,7 +76,7 @@ are needed (on Arch, `pacman` asks for `sudo` to install the package). You can
 read [install.sh](install.sh) and [install.ps1](install.ps1) before running
 them.
 
-### Manual download
+### 📦 Manual download
 
 | Platform | Latest stable release |
 | --- | --- |
