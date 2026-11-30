@@ -19,7 +19,7 @@ Card::Card(const int &p, const int &n) {
     m_club = p;
     m_number = n;
     m_visible = false;
-    m_colour = m_club % _CH_COL != 0;
+    m_color = m_club % _CH_COL != 0;
 }
 
 Card::Card(const Card &c) {
@@ -60,7 +60,7 @@ void Card::turn() {
 
 
 bool Card::operator<(const Card &c) const {
-    return m_colour != c.m_colour && m_number == (c.m_number - 1);
+    return m_color != c.m_color && m_number == (c.m_number - 1);
 }
 
 bool Card::operator>(const Card &c) const {
@@ -74,7 +74,7 @@ Card &Card::operator=(const Card &c) {
         m_club = c.m_club;
         m_number = c.m_number;
         m_visible = c.m_visible;
-        m_colour = c.m_colour;
+        m_color = c.m_color;
     }
     return *this;
 }

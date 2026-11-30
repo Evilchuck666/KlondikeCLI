@@ -97,7 +97,7 @@ private:
     int m_club;
     int m_number;
     bool m_visible;
-    bool m_colour;
+    bool m_color;
 };
 
 #endif /* CARD_H_ */
