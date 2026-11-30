@@ -107,7 +107,7 @@ If the package is not on the AUR, `install.sh` builds the PKGBUILD from
 | `Game.h` / `Game.cpp` | Game rules: stock, waste, foundations, moves and score. |
 | `Board.h` / `Board.cpp` | The seven tableau columns: dealing, legal moves and printing. |
 | `Deck.h` / `Deck.cpp` | The 52-card deck, shuffled with a seeded Fisher–Yates (Sattolo variant). |
-| `Card.h` / `Card.cpp` | A card: suit, rank, colour and whether it is face up. |
+| `Card.h` / `Card.cpp` | A card: suit, rank, color and whether it is face up. |
 | `Stack.h` / `Stack.cpp` | A linked-list stack of cards, used for the stock, waste and foundations. |
 | `install.sh` / `install.ps1` | One-line installers for GNU/Linux and macOS, and for Windows. |
 | `packaging/arch/` | The `klondikecli-bin` PKGBUILD for the AUR, with its desktop entry and icon. |
